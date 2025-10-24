@@ -1,0 +1,25 @@
+{
+    "name": "Caleb Williams",
+    "age": 5,
+    "address": {
+        "street": "Janice Plains",
+        "city": "Boydmouth",
+        "state": "Virginia",
+        "zip": "80447"
+    },
+    "contact": {
+        "phone": "404-958-2471",
+        "servicePhone": "800119019"
+    },
+    "birthday": "2020-04-03",
+    "ip": "83.244.34.49",
+    "foo": "bar",
+    "profile": {
+        "about": "By civil expect soldier. People field difference.\nSee morning seat life. Computer religious race not.\nGovernment push recent whom. Claim TV last tree down rest.",
+        "bio": "Each ball spring live hand. Wide prevent establish.\nRate doctor nothing energy require.\nFactor fast market support second white. Likely water hit much. Article matter food machine."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
