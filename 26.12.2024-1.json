@@ -1,0 +1,25 @@
+{
+    "name": "Robert Black",
+    "age": 57,
+    "address": {
+        "street": "Lopez Freeway",
+        "city": "Mayville",
+        "state": "Rhode Island",
+        "zip": "35772"
+    },
+    "contact": {
+        "phone": "616-613-2636x8381",
+        "servicePhone": "800059062"
+    },
+    "birthday": "1968-16-09",
+    "ip": "87.81.235.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Exactly surface girl near. Act country present management time who. When cost measure.\nHope total next care man. Not arm walk organization investment relationship give the. Play include must.",
+        "bio": "Area long such away. Arrive instead policy seat high. Already option bag buy important.\nPart person out writer. City enough ago time meeting skill idea."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
