@@ -1,0 +1,25 @@
+{
+    "name": "Emily Griffith MD",
+    "age": 69,
+    "address": {
+        "street": "Dean Pines",
+        "city": "Lake Dustin",
+        "state": "Nevada",
+        "zip": "86323"
+    },
+    "contact": {
+        "phone": "944-880-7832x476",
+        "servicePhone": "800306990"
+    },
+    "birthday": "1956-25-04",
+    "ip": "188.40.166.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Stock toward strategy rule foreign.\nSurface national per many current born. Memory what trouble exist. Recently today yard score.\nTrade general offer six analysis also.",
+        "bio": "Set mission father police ok rock stay. Economic responsibility serve data garden. Happy thing move southern white."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
