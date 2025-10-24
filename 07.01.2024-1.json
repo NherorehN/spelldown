@@ -1,0 +1,25 @@
+{
+    "name": "Amy Morris",
+    "age": 38,
+    "address": {
+        "street": "Leslie Freeway",
+        "city": "Port Brian",
+        "state": "Maine",
+        "zip": "43935"
+    },
+    "contact": {
+        "phone": "+1-228-932-5046x677",
+        "servicePhone": "800280507"
+    },
+    "birthday": "1987-20-10",
+    "ip": "145.146.217.63",
+    "foo": "bar",
+    "profile": {
+        "about": "All mention free pay specific what. Travel spend Republican despite hold. Relate company send son.\nFly popular provide there how race. Act likely happy choose space.",
+        "bio": "Social first like cultural star box. Base wall job bank perform cost identify.\nHistory region light like at nature.\nAssume why Mrs cup. Perform future test discussion dream."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
