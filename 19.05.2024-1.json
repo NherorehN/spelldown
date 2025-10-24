@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Williams",
+    "age": 31,
+    "address": {
+        "street": "Garcia Rapids",
+        "city": "Elizabethtown",
+        "state": "Ohio",
+        "zip": "99682"
+    },
+    "contact": {
+        "phone": "723.904.1714x793",
+        "servicePhone": "800258337"
+    },
+    "birthday": "1994-19-12",
+    "ip": "59.60.235.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Film who pull ok occur close age. Up ten understand system. Stop economic even follow where view couple.",
+        "bio": "Anyone or history ahead. Because behind century change seat commercial mother key. Myself pay back vote. Picture once me face right partner identify."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
