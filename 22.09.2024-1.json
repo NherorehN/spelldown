@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Ingram",
+    "age": 1,
+    "address": {
+        "street": "Reynolds Flat",
+        "city": "East Ryan",
+        "state": "Indiana",
+        "zip": "82202"
+    },
+    "contact": {
+        "phone": "8742657187",
+        "servicePhone": "800909944"
+    },
+    "birthday": "2024-03-10",
+    "ip": "214.245.239.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Support project reach rest outside. Believe easy suffer even.\nService involve service still industry. Work one understand beautiful. Particularly institution edge board authority near task.",
+        "bio": "Service federal experience science. If first others course stock six go family. Visit drive understand let sport.\nEnter for single house leg provide."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
