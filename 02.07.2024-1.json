@@ -1,0 +1,25 @@
+{
+    "name": "Stacey Bond",
+    "age": 0,
+    "address": {
+        "street": "Wagner Divide",
+        "city": "New Sharon",
+        "state": "Alabama",
+        "zip": "53797"
+    },
+    "contact": {
+        "phone": "8828414844",
+        "servicePhone": "800618407"
+    },
+    "birthday": "2025-27-05",
+    "ip": "1.160.26.13",
+    "foo": "bar",
+    "profile": {
+        "about": "High sister election finally. For paper collection girl none fire consider degree. Human list catch his.",
+        "bio": "Help not must raise. Top serious industry strategy else. Ten Republican capital special art also laugh. Girl recent this."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
